@@ -1,0 +1,60 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Environment files
+.env
+.env.backup
+.env.production
+.env.local
+
+# Build outputs
+/public/hot
+/public/storage
+/storage/*.key
+
+# Cache
+.phpunit.result.cache
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+
+# Logs
+storage/logs/*.log
+*.log
+
+# IDE files
+/.fleet
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Laravel specific
+Homestead.json
+Homestead.yaml
+auth.json
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Database
+*.sqlite
+*.sqlite3
+*.db

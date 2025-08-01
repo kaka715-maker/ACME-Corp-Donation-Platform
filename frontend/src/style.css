@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS for dynamic progress bars */
+@layer components {
+  .progress-bar {
+    @apply w-full bg-gray-200 rounded-full h-2 overflow-hidden;
+  }
+  
+  .progress-fill {
+    @apply bg-blue-600 h-2 rounded-full transition-all duration-300;
+  }
+  
+  .progress-fill--completed {
+    @apply bg-green-600;
+  }
+  
+  .progress-fill--warning {
+    @apply bg-yellow-600;
+  }
+  
+  .progress-fill--danger {
+    @apply bg-red-600;
+  }
+  
+  /* Dynamic width classes for progress bars */
+  .progress-width-0 { width: 0%; }
+  .progress-width-5 { width: 5%; }
+  .progress-width-10 { width: 10%; }
+  .progress-width-15 { width: 15%; }
+  .progress-width-20 { width: 20%; }
+  .progress-width-25 { width: 25%; }
+  .progress-width-30 { width: 30%; }
+  .progress-width-35 { width: 35%; }
+  .progress-width-40 { width: 40%; }
+  .progress-width-45 { width: 45%; }
+  .progress-width-50 { width: 50%; }
+  .progress-width-55 { width: 55%; }
+  .progress-width-60 { width: 60%; }
+  .progress-width-65 { width: 65%; }
+  .progress-width-70 { width: 70%; }
+  .progress-width-75 { width: 75%; }
+  .progress-width-80 { width: 80%; }
+  .progress-width-85 { width: 85%; }
+  .progress-width-90 { width: 90%; }
+  .progress-width-95 { width: 95%; }
+  .progress-width-100 { width: 100%; }
+  
+  /* Chart bar heights */
+  .chart-bar {
+    @apply bg-blue-600 rounded-t transition-all duration-300;
+  }
+  
+  .chart-bar--small { height: 20px; }
+  .chart-bar--medium { height: 40px; }
+  .chart-bar--large { height: 60px; }
+  .chart-bar--xlarge { height: 80px; }
+  .chart-bar--xxlarge { height: 100px; }
+  .chart-bar--xxxlarge { height: 120px; }
+  .chart-bar--huge { height: 140px; }
+  .chart-bar--xhuge { height: 160px; }
+  .chart-bar--xxhuge { height: 180px; }
+  .chart-bar--xxxhuge { height: 200px; }
+  
+  /* Status badges */
+  .status-badge {
+    @apply inline-flex px-2 py-1 text-xs font-semibold rounded-full;
+  }
+  
+  .status-badge--active {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .status-badge--completed {
+    @apply bg-blue-100 text-blue-800;
+  }
+  
+  .status-badge--completed-success {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .status-badge--draft {
+    @apply bg-gray-100 text-gray-800;
+  }
+  
+  .status-badge--pending {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  /* Completion indicators */
+  .completion-indicator {
+    @apply inline-flex items-center px-2 py-1 text-xs font-semibold rounded-full;
+  }
+  
+  .completion-indicator--success {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .completion-text {
+    @apply text-sm font-medium;
+  }
+  
+  .completion-text--success {
+    @apply text-green-600;
+  }
+  
+  .completion-text--warning {
+    @apply text-yellow-600;
+  }
+  
+  .completion-text--danger {
+    @apply text-red-500;
+  }
+}
+
+/* Global styles for ACME Corp Donation Platform */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.alert {
+  padding: 12px 16px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.alert-warning {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mt-3 {
+  margin-top: 15px;
+}
+
+.mb-3 {
+  margin-bottom: 15px;
+}
+
+.p-3 {
+  padding: 15px;
+}
